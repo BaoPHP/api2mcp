@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.BaoPHP/api2mcp",
+  "title": "api2mcp",
+  "description": "把任意 OpenAPI 3.x 服务转成 MCP Server 的零依赖生成器：环境变量密钥不落盘、5xx/429 指数退避重试、结构化错误解析、OpenAPI 3.1 / Pydantic anyOf 完整支持、鉴权方案自动提示。",
+  "version": "0.2.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "api2mcp",
+      "version": "0.2.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/BaoPHP/api2mcp",
+    "source": "github"
+  }
+}

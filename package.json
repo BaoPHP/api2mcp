@@ -1,0 +1,21 @@
+{
+  "name": "api2mcp",
+  "version": "0.2.0",
+  "description": "把 OpenAPI 3.x 服务转成 MCP Server 的零依赖生成器",
+  "main": "server.js",
+  "bin": {
+    "api2mcp": "server.js"
+  },
+  "scripts": {
+    "test": "node test/smoke.js"
+  },
+  "license": "MIT",
+  "mcpName": "io.github.BaoPHP/api2mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BaoPHP/api2mcp.git"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

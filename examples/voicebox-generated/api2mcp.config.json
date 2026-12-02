@@ -1,0 +1,11 @@
+{
+  "spec": "D:\\Code\\MVP\\2026\\voicebox\\docs\\openapi.json",
+  "baseUrl": "http://127.0.0.1:8000",
+  "name": "voicebox API",
+  "headers": {},
+  "secretTemplates": [],
+  "allowWrite": true,
+  "timeoutMs": 15000,
+  "retry": 0,
+  "retryDelayMs": 500
+}
